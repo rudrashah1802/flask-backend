@@ -21,7 +21,7 @@ pipeline {
         stage('Deploy Flask') {
             steps {
                 echo 'Deploying Flask application'
-                sh 'sudo /usr/local/bin/deploy-flask'
+               sh 'sudo /usr/local/bin/deploy-flask "$WORKSPACE"'
             }
         }
     }
